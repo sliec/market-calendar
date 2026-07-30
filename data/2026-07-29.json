@@ -1,0 +1,65 @@
+{
+  "date": "2026-07-29",
+  "timeLabel": "尾盘 14:55",
+  "views": {
+    "overall": {
+      "sentiment": "up",
+      "emoji": "🔥",
+      "judgment": "A股走出独立行情",
+      "narrative": "SOX四连跌-4.49%、KOSPI单日暴跌-10.84%，但A股V型反转，上证+0.42%。非银金融超大单暴增300%，传媒/商贸连续两日强势，一日游魔咒被打破。市场韧性超预期。"
+    },
+    "indices": [
+      {"name": "上证", "change": 0.42},
+      {"name": "深证", "change": 0.82},
+      {"name": "创业板", "change": 1.13},
+      {"name": "科创50", "change": 0.83}
+    ],
+    "keyViews": [
+      {
+        "title": "一日游魔咒被打破",
+        "content": "昨天涨幅TOP5板块（传媒、商贸、非银、食饮、美容）今天全部维持正收益，其中3个加速上涨。这不是反弹，是消费/服务板块的独立趋势正在形成。"
+      },
+      {
+        "title": "非银金融是主力资金方向",
+        "content": "非银金融超大单净流入暴增300%，是全场资金流入最猛的板块。券商银行正在成为主力建仓方向，值得持续关注。"
+      },
+      {
+        "title": "A股展现独立性",
+        "content": "SOX四连跌、KOSPI创近年单日最大跌幅，A股却走出V型反转。说明国内资金正在主导定价，外盘影响被低估。"
+      }
+    ],
+    "overseas": [
+      {"name": "SOX(费城半导体)", "value": 4645, "change": -4.49, "change5d": -4.49, "trend": "四连跌，极度恐慌"},
+      {"name": "纳斯达克", "value": 19794, "change": -0.37, "change5d": -2.15, "trend": "高位回调"},
+      {"name": "S&P 500", "value": 6246, "change": -0.05, "change5d": -0.92, "trend": "相对抗跌"},
+      {"name": "KOSPI(韩国)", "value": 2705, "change": -10.84, "change5d": -10.84, "trend": "单日暴跌，罕见"}
+    ],
+    "sectors": {
+      "bullish": [
+        {"sector": "传媒", "reason": "连续两日领涨，资金持续流入"},
+        {"sector": "商贸零售", "reason": "消费复苏主线确认"},
+        {"sector": "美容护理", "reason": "消费板块联动走强"},
+        {"sector": "食品饮料", "reason": "资金从科技转向消费防御"}
+      ],
+      "bullishNote": "消费/服务板块形成独立于外盘的趋势，一日游魔咒被打破是关键信号。",
+      "bearish": [
+        {"sector": "电子", "reason": "SOX四连跌拖累，午后反弹待验证"},
+        {"sector": "银行", "reason": "31板块中最弱，资金选择非银"}
+      ],
+      "bearishNote": "电子受外盘冲击最大，但午后反弹说明恐慌有限。银行相对弱势，资金在金融内部做了切换。"
+    },
+    "predVsActual": [
+      {"signal": "SOX→电子", "predicted": -1.39, "actual": -0.52, "deviation": 0.87},
+      {"signal": "SOX→通信", "predicted": -1.44, "actual": -0.38, "deviation": 1.06},
+      {"signal": "KOSPI→汽车", "predicted": -3.79, "actual": 0.18, "deviation": 3.97},
+      {"signal": "KOSPI→电力设备", "predicted": -3.79, "actual": 0.53, "deviation": 4.32}
+    ],
+    "findings": [
+      {"type": "opportunity", "title": "消费独立行情确认", "content": "传媒/商贸/美容/食饮连续两日强势，一日游模式被打破。消费板块正在形成独立于外盘的趋势性行情。"},
+      {"type": "opportunity", "title": "非银金融超大单暴增", "content": "非银金融超大单净流入增长300%，券商成为主力资金主攻方向。"},
+      {"type": "opportunity", "title": "A股展现独立韧性", "content": "KOSPI暴跌-10.84%、SOX四连跌，A股V型反转。国内资金主导定价能力增强。"},
+      {"type": "risk", "title": "银行板块相对最弱", "content": "银行涨幅排名31板块末位，资金在金融板块内部从银行切换至非银。"},
+      {"type": "watch", "title": "电子午后反弹需验证", "content": "电子午后出现反弹但尾盘未完全收复，需次日验证是否为有效企稳。"}
+    ]
+  }
+}
