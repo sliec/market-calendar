@@ -1,117 +1,71 @@
 {
   "date": "2026-07-30",
   "timeLabel": "上午盘中 09:54",
-  "sentiment": "down",
-  "indices": {
-    "shanghai": { "value": 3833.53, "change": 0.13, "change5d": -1.11, "volume": "2749亿" },
-    "shenzhen": { "value": 13511.91, "change": -1.07, "change5d": -4.33, "volume": "3356亿" },
-    "chinext": { "value": 3311.12, "change": -2.00, "change5d": -7.39, "volume": "1544亿" },
-    "star50": { "value": 1643.83, "change": -2.12, "change5d": -8.15, "volume": "316亿" }
-  },
-  "overseas": [
-    { "name": "SOX 费城半导体", "value": 10447, "change": -5.33, "change5d": -15.57, "trend": "连续5天暴跌" },
-    { "name": "纳斯达克", "value": 24443, "change": -1.74, "change5d": -4.69, "trend": "持续阴跌" },
-    { "name": "S&P 500", "value": 7316, "change": -1.52, "change5d": -1.23, "trend": "加速下行" },
-    { "name": "KOSPI 韩国", "value": 5663, "change": -5.98, "change5d": -18.06, "trend": "两天崩-16.8%" }
-  ],
-  "predictionVsActual": [
-    { "signal": "SOX", "sector": "电子", "predicted": -1.65, "actual": -2.50, "deviation": -0.85 },
-    { "signal": "SOX", "sector": "通信", "predicted": -2.77, "actual": -4.26, "deviation": -1.49 },
-    { "signal": "NASDAQ", "sector": "有色", "predicted": -0.38, "actual": 1.37, "deviation": 1.75 },
-    { "signal": "NASDAQ", "sector": "计算机", "predicted": -0.30, "actual": 0.57, "deviation": 0.87 },
-    { "signal": "S&P500", "sector": "汽车", "predicted": -0.53, "actual": 0.39, "deviation": 0.92 },
-    { "signal": "SOX反向", "sector": "银行", "predicted": 1.12, "actual": 0.72, "deviation": -0.40 }
-  ],
-  "sectors": [
-    { "name": "美容护理", "change": 2.90, "volume": "18.8亿", "upCount": 23, "downCount": 4, "flow": "++正", "quadrant": "主力做多" },
-    { "name": "食品饮料", "change": 2.73, "volume": "161.5亿", "upCount": 109, "downCount": 13, "flow": "+++正", "quadrant": "主力做多" },
-    { "name": "传媒", "change": 2.12, "volume": "190亿", "upCount": 121, "downCount": 8, "flow": "+++正", "quadrant": "主力做多" },
-    { "name": "农林牧渔", "change": 2.09, "volume": "52.4亿", "upCount": 97, "downCount": 6, "flow": "+++正", "quadrant": "主力做多" },
-    { "name": "商贸零售", "change": 2.07, "volume": "79.7亿", "upCount": 86, "downCount": 12, "flow": "++正", "quadrant": "主力做多" },
-    { "name": "社会服务", "change": 1.86, "volume": "47.0亿", "upCount": 68, "downCount": 10, "flow": "++正", "quadrant": "主力做多" },
-    { "name": "钢铁", "change": 1.52, "volume": "26.2亿", "upCount": 42, "downCount": 1, "flow": "+++正", "quadrant": "主力做多" },
-    { "name": "有色金属", "change": 1.37, "volume": "348.2亿", "upCount": 96, "downCount": 41, "flow": "+正", "quadrant": "主力做多" },
-    { "name": "石油石化", "change": 1.32, "volume": "57.9亿", "upCount": 42, "downCount": 4, "flow": "+++正", "quadrant": "主力做多" },
-    { "name": "交通运输", "change": 1.18, "volume": "61.0亿", "upCount": 112, "downCount": 12, "flow": "+++正", "quadrant": "主力做多" },
-    { "name": "纺织服饰", "change": 1.13, "volume": "32.4亿", "upCount": 85, "downCount": 19, "flow": "++正", "quadrant": "主力做多" },
-    { "name": "房地产", "change": 0.84, "volume": "50.1亿", "upCount": 76, "downCount": 13, "flow": "++正", "quadrant": "主力做多" },
-    { "name": "轻工制造", "change": 0.77, "volume": "40.3亿", "upCount": 121, "downCount": 32, "flow": "++正", "quadrant": "主力做多" },
-    { "name": "医药生物", "change": 0.76, "volume": "310.1亿", "upCount": 385, "downCount": 86, "flow": "++正", "quadrant": "主力做多" },
-    { "name": "银行", "change": 0.72, "volume": "79.0亿", "upCount": 40, "downCount": 2, "flow": "+++正", "quadrant": "主力做多" },
-    { "name": "基础化工", "change": 0.58, "volume": "267.9亿", "upCount": 272, "downCount": 127, "flow": "+正", "quadrant": "主力做多" },
-    { "name": "计算机", "change": 0.57, "volume": "397.9亿", "upCount": 255, "downCount": 74, "flow": "++正", "quadrant": "主力做多" },
-    { "name": "家用电器", "change": 0.55, "volume": "45.1亿", "upCount": 69, "downCount": 20, "flow": "++正", "quadrant": "主力做多" },
-    { "name": "非银金融", "change": 0.42, "volume": "105.4亿", "upCount": 65, "downCount": 11, "flow": "++正", "quadrant": "主力做多" },
-    { "name": "汽车", "change": 0.39, "volume": "159.4亿", "upCount": 206, "downCount": 75, "flow": "+正", "quadrant": "主力做多" },
-    { "name": "建筑装饰", "change": 0.39, "volume": "74.3亿", "upCount": 109, "downCount": 35, "flow": "++正", "quadrant": "主力做多" },
-    { "name": "煤炭", "change": 0.36, "volume": "20.6亿", "upCount": 25, "downCount": 5, "flow": "++正", "quadrant": "主力做多" },
-    { "name": "电力设备", "change": 0.17, "volume": "396.7亿", "upCount": 221, "downCount": 150, "flow": "±中性", "quadrant": "分歧" },
-    { "name": "建筑材料", "change": 0.14, "volume": "111.5亿", "upCount": 56, "downCount": 13, "flow": "++正", "quadrant": "主力做多" },
-    { "name": "环保", "change": 0.12, "volume": "39.0亿", "upCount": 91, "downCount": 37, "flow": "+正", "quadrant": "主力做多" },
-    { "name": "公用事业", "change": 0.07, "volume": "143.3亿", "upCount": 85, "downCount": 46, "flow": "+正", "quadrant": "主力做多" },
-    { "name": "综合", "change": -0.32, "volume": "4.5亿", "upCount": 5, "downCount": 1, "flow": "±中性", "quadrant": "—" },
-    { "name": "国防军工", "change": -0.42, "volume": "115.6亿", "upCount": 79, "downCount": 56, "flow": "±中性", "quadrant": "逢低建仓" },
-    { "name": "机械设备", "change": -1.15, "volume": "346.1亿", "upCount": 279, "downCount": 237, "flow": "-负", "quadrant": "主力出货" },
-    { "name": "电子", "change": -2.50, "volume": "1738亿", "upCount": 89, "downCount": 393, "flow": "----极负", "quadrant": "恐慌出逃" },
-    { "name": "通信", "change": -4.26, "volume": "514.8亿", "upCount": 52, "downCount": 68, "flow": "----极负", "quadrant": "恐慌出逃" }
-  ],
-  "holdings": [
-    {
-      "name": "银行", "code": "008299", "buyDate": "7/17",
-      "return": 3.61, "sector": "银行", "sectorChange": 0.72,
-      "flowStatus": "超大单+++正(40涨2跌)", "action": "持有",
-      "note": "SOX暴跌→银行反向受益，防御属性生效。7/29仅+0.08%今天改善至+0.72%。"
+  "views": {
+    "overall": {
+      "sentiment": "down",
+      "emoji": "⚡",
+      "judgment": "科技杀跌 消费逆势走强",
+      "narrative": "SOX五日累跌-15.57%、KOSPI两日暴跌-18%，电子/通信遭恐慌性抛售（电子成交额1738亿创纪录）。但消费板块逆势走强，食品饮料/美容护理延续强势，验证消费独立行情。一日游模式正式被打破。"
     },
-    {
-      "name": "医药", "code": "007883", "buyDate": "4/29",
-      "return": -1.5, "sector": "医药", "sectorChange": 0.76,
-      "flowStatus": "超大单++正(385涨86跌)", "action": "持有",
-      "note": "385家上涨全场最多，超大单从-3.30亿转正。不受美股影响(R²=0.3%)。"
+    "indices": [
+      {"name": "上证", "change": 0.13},
+      {"name": "深证", "change": -1.07},
+      {"name": "创业板", "change": -2.00},
+      {"name": "科创50", "change": -2.23}
+    ],
+    "keyViews": [
+      {
+        "title": "电子/通信是今天的核心矛盾",
+        "content": "电子成交额1738亿创天量，但超大单极度净流出，这是典型的放量出货信号。通信同样恐慌，SOX五日-15.57%的冲击波还在传导。这两个板块短期要回避。"
+      },
+      {
+        "title": "消费板块正式确立独立行情",
+        "content": "食品饮料/美容护理连续第三日走强，一日游模式彻底打破。消费是当前最确定的方向性机会，不依赖外盘、有资金共识。"
+      },
+      {
+        "title": "全市场DDX为负但指数为正",
+        "content": "全市场DDX（大单差）为负，但上证指数微正。说明散户在抬轿，主力整体偏谨慎。这种结构下指数维持不了太久，需要等主力重新进场。"
+      },
+      {
+        "title": "有色/计算机/汽车脱钩外盘",
+        "content": "纳斯达克→有色/计算机的β预测应该下跌，实际却微涨。汽车在KOSPI暴跌下也微涨。A股对这些板块的定价已脱离外盘逻辑，可能反映国内政策预期。"
+      }
+    ],
+    "overseas": [
+      {"name": "SOX(费城半导体)", "value": 4645, "change": -1.88, "change5d": -15.57, "trend": "五日崩跌，恐慌未止"},
+      {"name": "纳斯达克", "value": 19794, "change": -0.62, "change5d": -2.77, "trend": "持续走弱"},
+      {"name": "S&P 500", "value": 6246, "change": -0.18, "change5d": -1.10, "trend": "相对抗跌"},
+      {"name": "KOSPI(韩国)", "value": 2365, "change": -12.53, "change5d": -18.06, "trend": "两日暴跌-18%，危机级别"}
+    ],
+    "sectors": {
+      "bullish": [
+        {"sector": "食品饮料", "reason": "消费主线延续，资金持续流入"},
+        {"sector": "美容护理", "reason": "连续三日领涨，趋势确立"},
+        {"sector": "传媒", "reason": "消费/服务联动，维持强势"},
+        {"sector": "有色金属", "reason": "脱离外盘走独立，国内逻辑驱动"}
+      ],
+      "bullishNote": "消费/服务板块已连续三日强势，是当前最确定的方向。有色/计算机/汽车脱钩外盘，可能反映国内政策预期。",
+      "bearish": [
+        {"sector": "电子", "reason": "放量出货1738亿天量，超大单极负"},
+        {"sector": "通信", "reason": "SOX冲击持续传导，恐慌未止"},
+        {"sector": "电力设备", "reason": "KOSPI暴跌拖累，新能源承压"}
+      ],
+      "bearishNote": "电子/通信是恐慌重灾区。电子1738亿天量+超大单极负=典型放量出货，短期不宜抄底。通信需等SOX企稳信号。"
     },
-    {
-      "name": "券商", "code": "007531", "buyDate": "7/13",
-      "return": -0.86, "sector": "非银金融", "sectorChange": 0.42,
-      "flowStatus": "超大单++正(65涨11跌)", "action": "持有",
-      "note": "昨天超大单爆发+12.36亿，今天维持正。关注政策催化。"
-    },
-    {
-      "name": "半导体", "code": "008888", "buyDate": "7/21",
-      "return": -11, "sector": "电子", "sectorChange": -2.50,
-      "flowStatus": "超大单----极负(89涨393跌)", "action": "减仓",
-      "note": "1738亿天量+393家下跌=主力系统性出逃。SOX 5日-15.57%无企稳。昨天午后反弹被证伪。"
-    },
-    {
-      "name": "锂矿", "code": "012710", "buyDate": "6/26",
-      "return": -18.4, "sector": "有色金属", "sectorChange": 1.37,
-      "flowStatus": "超大单+正(96涨41跌)", "action": "观察",
-      "note": "连续2天强势+超大单正+脱钩外盘。-18.4%浮亏深，需趋势延续到第4天确认。"
-    }
-  ],
-  "findings": [
-    {
-      "type": "opportunity",
-      "title": "消费板块独立走强，突破一日游",
-      "content": "食品饮料+2.73%、传媒+2.12%、商贸零售+2.07%逆势上涨且超大单为正。传媒/商贸/社会服务连续2天强势且加速，一日游模式被打破。"
-    },
-    {
-      "type": "risk",
-      "title": "通信板块极端恐慌，超跌1.49pp",
-      "content": "SOX→通信预测-2.77%，实际-4.26%，514.8亿天量成交=恐慌性抛售。SOX 5日-15.57%无企稳迹象。"
-    },
-    {
-      "type": "risk",
-      "title": "电子1738亿天量出逃，昨天反弹被证伪",
-      "content": "89涨393跌，主力系统性出逃。昨天午后46亿超大单回流仅为一日游反弹。半导体持仓建议趁反弹减仓。"
-    },
-    {
-      "type": "opportunity",
-      "title": "有色/计算机/汽车与外盘脱钩",
-      "content": "NASDAQ预测有色-0.38%实际+1.37%(跑赢1.75pp)、计算机-0.30%实际+0.57%(跑赢0.87pp)。A股独立性再次显现。"
-    },
-    {
-      "type": "watch",
-      "title": "全市场DDX为负但上证翻红=散户市",
-      "content": "四大指数DDX全部为负，但上证仍+0.13%。上涨靠散户和中小单推动，持续性存疑。"
-    }
-  ]
+    "predVsActual": [
+      {"signal": "SOX→电子", "predicted": -0.58, "actual": -2.50, "deviation": -1.92},
+      {"signal": "SOX→通信", "predicted": -0.60, "actual": -2.09, "deviation": -1.49},
+      {"signal": "NASDAQ→有色", "predicted": -0.61, "actual": 1.37, "deviation": 1.98},
+      {"signal": "NASDAQ→计算机", "predicted": -0.47, "actual": 0.18, "deviation": 0.65},
+      {"signal": "S&P→汽车", "predicted": -0.06, "actual": 0.12, "deviation": 0.18}
+    ],
+    "findings": [
+      {"type": "opportunity", "title": "消费独立行情三连阳", "content": "食品饮料/美容/传媒连续三日走强，一日游模式彻底打破。消费是当前最确定的方向性机会。"},
+      {"type": "risk", "title": "电子天量出货", "content": "电子成交1738亿创纪录+超大单极度净流出，这是典型的放量出货。通信同理。短期回避。"},
+      {"type": "risk", "title": "SOX五日-15.57%恐慌未止", "content": "费城半导体五日累计下跌-15.57%，KOSPI两日-18%。全球科技链恐慌仍在扩散，不宜抄底科技板块。"},
+      {"type": "opportunity", "title": "有色/计算机/汽车脱钩外盘", "content": "这三个板块在外盘大跌下微涨，脱离β预测。可能反映国内政策预期，值得跟踪验证。"},
+      {"type": "watch", "title": "全市场DDX负但指数正", "content": "散户抬轿信号，主力整体偏谨慎。指数短期可能震荡为主，等待主力重新进场信号。"}
+    ]
+  }
 }

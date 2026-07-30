@@ -14,17 +14,23 @@ export default function Home() {
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    fetch('/data/index.json')
+    fetch('/market-calendar/data/index.json')
       .then(r => r.json())
       .then(data => { setScans(data); setLoading(false) })
-      .catch(() => setLoading(false))
+      .catch(() => {
+        fetch('/data/index.json')
+          .then(r => r.json())
+          .then(data => { setScans(data); setLoading(false) })
+          .catch(() => setLoading(false))
+      })
   }, [])
 
   const handleDayClick = async (dateStr) => {
     if (!scans[dateStr]) return
     setSelectedDate(dateStr)
     try {
-      const r = await fetch(`/data/${dateStr}.json`)
+      const r = await fetch(`/market-calendar/data/${dateStr}.json`)
+        .catch(() => fetch(`/data/${dateStr}.json`))
       setSelectedData(await r.json())
     } catch {
       setSelectedData(scans[dateStr])
@@ -57,26 +63,26 @@ export default function Home() {
         <meta name="viewport" content="width=device-width, initial-scale=1" />
       </Head>
 
-      <div className="max-w-6xl mx-auto px-4 py-5">
+      <div className="max-w-5xl mx-auto px-4 py-6">
         {/* Header */}
-        <div className="flex items-center justify-between mb-5">
+        <div className="flex items-center justify-between mb-6">
           <div>
-            <h1 className="text-xl font-bold text-slate-100">A股每日扫描</h1>
-            <p className="text-xs text-slate-500 mt-1">量价四象限 · 一日游验证 · 四维分析</p>
+            <h1 className="text-lg font-bold" style={{color: 'var(--text-primary)'}}>A股扫描日历</h1>
+            <p className="text-xs mt-1" style={{color: 'var(--text-muted)'}}>每日市场观点记录</p>
           </div>
-          <div className="flex items-center gap-3">
-            <button onClick={prevMonth} className="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 text-slate-400 hover:text-white flex items-center justify-center cursor-pointer text-sm">←</button>
-            <span className="text-base font-semibold text-slate-200 min-w-[100px] text-center">
+          <div className="flex items-center gap-2">
+            <button onClick={prevMonth} className="w-8 h-8 rounded-lg border text-sm flex items-center justify-center cursor-pointer" style={{borderColor: 'var(--border)', background: 'var(--card-bg)', color: 'var(--text-secondary)'}}>←</button>
+            <span className="text-sm font-semibold min-w-[90px] text-center" style={{color: 'var(--text-primary)'}}>
               {currentMonth.year}年{currentMonth.month + 1}月
             </span>
-            <button onClick={nextMonth} className="w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 text-slate-400 hover:text-white flex items-center justify-center cursor-pointer text-sm">→</button>
-            <button onClick={todayMonth} className="px-3 h-8 rounded-lg bg-slate-800 border border-slate-700 text-slate-400 hover:text-white text-xs cursor-pointer">今天</button>
+            <button onClick={nextMonth} className="w-8 h-8 rounded-lg border text-sm flex items-center justify-center cursor-pointer" style={{borderColor: 'var(--border)', background: 'var(--card-bg)', color: 'var(--text-secondary)'}}>→</button>
+            <button onClick={todayMonth} className="px-3 h-8 rounded-lg border text-xs cursor-pointer" style={{borderColor: 'var(--border)', background: 'var(--card-bg)', color: 'var(--text-secondary)'}}>今天</button>
           </div>
         </div>
 
         {/* Calendar */}
         {loading ? (
-          <div className="text-center py-20 text-slate-500">加载中...</div>
+          <div className="text-center py-20" style={{color: 'var(--text-muted)'}}>加载中...</div>
         ) : (
           <Calendar
             year={currentMonth.year}
@@ -86,13 +92,12 @@ export default function Home() {
           />
         )}
 
-        {/* Stats footer */}
-        <div className="mt-4 flex gap-4 text-xs text-slate-500 justify-center">
-          <span>共 {Object.keys(scans).length} 次扫描</span>
+        {/* Footer */}
+        <div className="mt-5 flex gap-4 text-xs justify-center" style={{color: 'var(--text-muted)'}}>
+          <span>共 {Object.keys(scans).length} 篇看法</span>
           <span>·</span>
-          <span className="text-red-400">■ 涨</span>
-          <span className="text-green-400">■ 跌</span>
-          <span className="text-slate-600">■ 无数据</span>
+          <span style={{color: 'var(--rise)'}}>● 偏多</span>
+          <span style={{color: 'var(--fall)'}}>● 偏空</span>
         </div>
       </div>
 
