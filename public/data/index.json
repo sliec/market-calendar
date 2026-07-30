@@ -1,0 +1,47 @@
+{
+  "2026-07-29": {
+    "date": "2026-07-29",
+    "timeLabel": "尾盘",
+    "sentiment": "up",
+    "indices": {
+      "shanghai": { "value": 3828.69, "change": 0.42 },
+      "shenzhen": { "value": 13655.30, "change": 1.10 },
+      "chinext": { "value": 3378.11, "change": 1.58 },
+      "star50": { "value": 1679.32, "change": 0.39 }
+    },
+    "topSectors": [
+      { "name": "非银金融", "change": 1.27 },
+      { "name": "有色金属", "change": 1.75 },
+      { "name": "传媒", "change": 2.12 },
+      { "name": "商贸零售", "change": 1.85 },
+      { "name": "社会服务", "change": 1.62 }
+    ],
+    "bottomSectors": [
+      { "name": "电子", "change": -1.00 },
+      { "name": "银行", "change": 0.08 }
+    ]
+  },
+  "2026-07-30": {
+    "date": "2026-07-30",
+    "timeLabel": "上午盘中",
+    "sentiment": "down",
+    "indices": {
+      "shanghai": { "value": 3833.53, "change": 0.13 },
+      "shenzhen": { "value": 13511.91, "change": -1.07 },
+      "chinext": { "value": 3311.12, "change": -2.00 },
+      "star50": { "value": 1643.83, "change": -2.12 }
+    },
+    "topSectors": [
+      { "name": "美容护理", "change": 2.90 },
+      { "name": "食品饮料", "change": 2.73 },
+      { "name": "传媒", "change": 2.12 },
+      { "name": "农林牧渔", "change": 2.09 },
+      { "name": "商贸零售", "change": 2.07 }
+    ],
+    "bottomSectors": [
+      { "name": "通信", "change": -4.26 },
+      { "name": "电子", "change": -2.50 },
+      { "name": "机械设备", "change": -1.15 }
+    ]
+  }
+}
